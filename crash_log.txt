@@ -1,0 +1,88 @@
+--------- beginning of main
+11-24 05:36:49.983 E/libbinder.Binder(  822): BBinder_init Processname  <pre-initialized>  
+11-24 05:36:49.983 E/libbinder.Binder(  822): BBinder_init hasGetProcessName  <pre-initialized>
+11-24 05:36:50.034 E/ShaderCache(  822): New GLES or Vulkan version 1852141647
+11-24 05:36:50.567 E/GraphResponse(  822): {HttpStatus: 400, errorCode: 100, subErrorCode: 33, errorType: GraphMethodException, errorMessage: Unsupported get request. Object with ID '1067191693314092' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api}
+11-24 05:36:50.628 E/MEMCWrapper(  822): MEMC_POST_PROCESSING_ENABLE_PROPERTY false.
+11-24 05:36:50.759 E/Unity   (  822): java.net.ConnectException: Failed to connect to config.uca.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:50.759 E/Unity   (  822):  
+11-24 05:36:50.759 E/Unity   (  822): (Filename:  Line: 390)
+11-24 05:36:50.819 E/Unity   (  822): java.net.ConnectException: Failed to connect to cdp.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:50.819 E/Unity   (  822):  
+11-24 05:36:50.819 E/Unity   (  822): (Filename:  Line: 390)
+--------- beginning of crash
+11-24 05:36:50.850 E/AndroidRuntime(  822): FATAL EXCEPTION: main
+11-24 05:36:50.850 E/AndroidRuntime(  822): Process: com.edengames.GTSpirit, PID: 822
+11-24 05:36:50.850 E/AndroidRuntime(  822): java.lang.NoSuchMethodError: public default void android.content.ServiceConnection.onServiceConnected(android.content.ComponentName,android.os.IBinder,android.app.IBinderSession)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at bitter.jnibridge.JNIBridge.invoke(Native Method)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at bitter.jnibridge.JNIBridge$a.invoke(dex-id-26942bcccb321ce4b2b21b8213e22ab3ade1cf2c:20)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at java.lang.reflect.Proxy.invoke(Proxy.java:1009)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at $Proxy5.onServiceConnected(Unknown Source)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.app.LoadedApk$ServiceDispatcher.doConnected(LoadedApk.java:2518)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2560)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.os.Handler.handleCallback(Handler.java:1154)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.os.Handler.dispatchMessageImpl(Handler.java:140)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.os.Handler.dispatchMessage(Handler.java:129)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.os.Looper.loopOnce(Looper.java:316)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.os.Looper.loop(Looper.java:422)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at android.app.ActivityThread.main(ActivityThread.java:10945)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:620)
+11-24 05:36:50.850 E/AndroidRuntime(  822): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1010)
+11-24 05:36:52.573 E/libbinder.Binder( 1974): BBinder_init Processname  <pre-initialized>  
+11-24 05:36:52.573 E/libbinder.Binder( 1974): BBinder_init hasGetProcessName  <pre-initialized>
+11-24 05:36:53.212 E/GraphResponse( 1974): {HttpStatus: 400, errorCode: 100, subErrorCode: 33, errorType: GraphMethodException, errorMessage: Unsupported get request. Object with ID '1067191693314092' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api}
+11-24 05:36:53.273 E/MEMCWrapper( 1974): MEMC_POST_PROCESSING_ENABLE_PROPERTY false.
+11-24 05:36:53.379 E/Unity   ( 1974): java.net.ConnectException: Failed to connect to config.uca.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:53.379 E/Unity   ( 1974):  
+11-24 05:36:53.379 E/Unity   ( 1974): (Filename:  Line: 390)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): FATAL EXCEPTION: main
+11-24 05:36:53.473 E/AndroidRuntime( 1974): Process: com.edengames.GTSpirit, PID: 1974
+11-24 05:36:53.473 E/AndroidRuntime( 1974): java.lang.NoSuchMethodError: public default void android.content.ServiceConnection.onServiceConnected(android.content.ComponentName,android.os.IBinder,android.app.IBinderSession)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at bitter.jnibridge.JNIBridge.invoke(Native Method)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at bitter.jnibridge.JNIBridge$a.invoke(dex-id-26942bcccb321ce4b2b21b8213e22ab3ade1cf2c:20)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at java.lang.reflect.Proxy.invoke(Proxy.java:1009)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at $Proxy5.onServiceConnected(Unknown Source)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.app.LoadedApk$ServiceDispatcher.doConnected(LoadedApk.java:2518)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2560)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.os.Handler.handleCallback(Handler.java:1154)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.os.Handler.dispatchMessageImpl(Handler.java:140)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.os.Handler.dispatchMessage(Handler.java:129)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.os.Looper.loopOnce(Looper.java:316)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.os.Looper.loop(Looper.java:422)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at android.app.ActivityThread.main(ActivityThread.java:10945)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:620)
+11-24 05:36:53.473 E/AndroidRuntime( 1974): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1010)
+11-24 05:36:53.476 E/Unity   ( 1974): java.net.ConnectException: Failed to connect to cdp.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:53.476 E/Unity   ( 1974):  
+11-24 05:36:53.476 E/Unity   ( 1974): (Filename:  Line: 390)
+11-24 05:36:59.054 E/libbinder.Binder( 1656): BBinder_init Processname  <pre-initialized>  
+11-24 05:36:59.054 E/libbinder.Binder( 1656): BBinder_init hasGetProcessName  <pre-initialized>
+11-24 05:36:59.097 E/ShaderCache( 1656): New GLES or Vulkan version 1852141647
+11-24 05:36:59.676 E/GraphResponse( 1656): {HttpStatus: 400, errorCode: 100, subErrorCode: 33, errorType: GraphMethodException, errorMessage: Unsupported get request. Object with ID '1067191693314092' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api}
+11-24 05:36:59.762 E/MEMCWrapper( 1656): MEMC_POST_PROCESSING_ENABLE_PROPERTY false.
+11-24 05:36:59.886 E/Unity   ( 1656): java.net.ConnectException: Failed to connect to config.uca.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:59.886 E/Unity   ( 1656):  
+11-24 05:36:59.886 E/Unity   ( 1656): (Filename:  Line: 390)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): FATAL EXCEPTION: main
+11-24 05:36:59.973 E/AndroidRuntime( 1656): Process: com.edengames.GTSpirit, PID: 1656
+11-24 05:36:59.973 E/AndroidRuntime( 1656): java.lang.NoSuchMethodError: public default void android.content.ServiceConnection.onServiceConnected(android.content.ComponentName,android.os.IBinder,android.app.IBinderSession)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at bitter.jnibridge.JNIBridge.invoke(Native Method)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at bitter.jnibridge.JNIBridge$a.invoke(dex-id-26942bcccb321ce4b2b21b8213e22ab3ade1cf2c:20)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at java.lang.reflect.Proxy.invoke(Proxy.java:1009)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at $Proxy5.onServiceConnected(Unknown Source)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.app.LoadedApk$ServiceDispatcher.doConnected(LoadedApk.java:2518)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.app.LoadedApk$ServiceDispatcher$RunConnection.run(LoadedApk.java:2560)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.os.Handler.handleCallback(Handler.java:1154)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.os.Handler.dispatchMessageImpl(Handler.java:140)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.os.Handler.dispatchMessage(Handler.java:129)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.os.Looper.loopOnce(Looper.java:316)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.os.Looper.loop(Looper.java:422)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at android.app.ActivityThread.main(ActivityThread.java:10945)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:620)
+11-24 05:36:59.973 E/AndroidRuntime( 1656): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1010)
+11-24 05:36:59.975 E/Unity   ( 1656): java.net.ConnectException: Failed to connect to cdp.cloud.unity3d.com/0.0.0.0:443
+11-24 05:36:59.975 E/Unity   ( 1656):  
+11-24 05:36:59.975 E/Unity   ( 1656): (Filename:  Line: 390)

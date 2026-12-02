@@ -1,0 +1,33 @@
+# Android packages, OBBs, and signing artifacts (keep private!)
+*.apk
+*.apks
+*.xapk
+*.idsig
+*.obb
+
+# Native binaries, metadata, and backups
+*.so
+*.so.bak
+*.dat
+*.dll
+*.exe
+*.jar
+*.zip
+
+# Decompiled, extracted, dumped, and build output directories
+apk_decoded/
+dump_output/
+extracted_apk/
+output_apk/
+Game obb/
+Tech J5 Gear.Club Obb/
+Tools/
+
+# Local working notes, Word docs, and Office lock files
+~$*
+*.docx
+ANDROID APK MODDING & PRESERVATION CONTEXT.txt
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
