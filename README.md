@@ -42,11 +42,21 @@ This project documents the reverse engineering and compatibility patching of a d
 
 ---
 
+## Verification Screenshots (Android 17 / Snapdragon 8 Gen 3)
+
+| 1. World Map & Hub | 2. Performance Shop / Garage | 3. Active Race Gameplay |
+| :---: | :---: | :---: |
+| ![World Map and Hub](screenshots/01-world-map.jpg) | ![Performance Shop Garage](screenshots/02-performance-shop.jpg) | ![Active Race Gameplay](screenshots/03-race-gameplay.jpg) |
+| Clean boot past `JNIBridge` crash with patched offline currency (`16,777,216`). | Bugatti Veyron rendered in garage with patched economy active. | Stable 3D race rendering at 277 kph on Android 17. |
+
+---
+
 ## Repository Contents
 
 | File | Description |
 | :--- | :--- |
 | [`README.md`](README.md) | Project documentation and technical breakdown |
+| [`screenshots/`](screenshots/) | Verification screenshots captured on Android 17 |
 | [`record_crash.ps1`](record_crash.ps1) | PowerShell helper to connect over Wireless ADB, clear logcat, capture error logs (`*:E`), and filter fatal crash signatures |
 | [`crash_log.txt`](crash_log.txt) | Captured `logcat` trace showing the `ServiceConnection.onServiceConnected` `NoSuchMethodError` prior to patching |
 | [`.gitignore`](.gitignore) | Ensures `.apk`, `.obb`, `.so`, `.dat`, decompiled folders, and local tools are never committed |
