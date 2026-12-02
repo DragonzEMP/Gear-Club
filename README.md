@@ -69,6 +69,6 @@ This project documents the reverse engineering and compatibility patching of a d
 To respect copyright and control distribution, the compiled APK and OBB files are **not** publicly downloadable from this repository.
 
 If you want to test or obtain the patched APK for personal preservation:
-1. Open an issue using the **[Request APK Access](../../issues/new?template=request-apk-access.md)** template (or contact me directly via the email on my GitHub profile).
+1. Open an issue using the **[Request APK Access](../../issues/new?template=request-apk-access.md)** template, or reach out directly via my portfolio at **https://portfolio-mu-swart-alhbvk5tux.vercel.app**.
 2. Share your device/Android version details if you'd like compatibility confirmation.
 3. Once approved, I will share a **restricted private link** (e.g., private Google Drive access) directly with you.
